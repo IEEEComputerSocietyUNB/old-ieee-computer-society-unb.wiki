@@ -9,7 +9,7 @@ Bem vindo ao quadro de conhecimento do ieee-computer-society-unb!
   - 😃 : Conheço e sei muito bem
   - 😎 : Conheço e sou jedi
 
-Caso de exemplo com Game of Thrones:
+- Caso de exemplo com Game of Thrones:
   - ❓ : Não sei nem quem é Jon Snow
   - 😟 : Vi o primeiro episódio e sei que tem dragão e zumbi
   - 😐 : Vi algumas temporadas, mas não tudo
