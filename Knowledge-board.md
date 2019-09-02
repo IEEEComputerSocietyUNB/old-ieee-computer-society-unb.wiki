@@ -24,4 +24,4 @@ Bem vindo ao quadro de conhecimento do ieee-computer-society-unb!
 | Anna           |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
 | Felipe Costa   |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
 | Felipe Hara    |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
-| Joan Guilherme |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
+| Joan Guilherme |   😃   | 😟  |   😐   |  😐  | 😟  |   ❓   | ❓  | ❓  |
