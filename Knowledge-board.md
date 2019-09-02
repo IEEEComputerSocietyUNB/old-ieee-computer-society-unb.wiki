@@ -20,7 +20,7 @@ Bem vindo ao quadro de conhecimento do ieee-computer-society-unb!
 |                | Inglês | Git | Python | HTML | CSS | Stylus | Pug | Elm |
 |----------------|--------|-----|--------|------|-----|--------|-----|-----|
 | Alexandre      |   😎   | 😃  |   😃   |  😃  | 😊  |   😐   | 😐  | 😐  |
-| Anderson       |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
+| Anderson       |   😃   | 😊  |   😊   |  😃  | 😃  |   ❓   | ❓  | ❓  |
 | Anna           |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
 | Felipe Costa   |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
 | Felipe Hara    |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
