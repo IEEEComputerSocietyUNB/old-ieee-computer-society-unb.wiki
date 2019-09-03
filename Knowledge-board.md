@@ -22,6 +22,6 @@ Bem vindo ao quadro de conhecimento do ieee-computer-society-unb!
 | Alexandre      |   😎   | 😃  |   😃   |  😃  | 😊  |   😐   | 😐  | 😐  |
 | Anderson       |   😃   | 😊  |   😊   |  😃  | 😃  |   ❓   | ❓  | ❓  |
 | Anna           |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
-| Felipe Costa   |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
+| Felipe Costa   |    😃  | 😐  |   😃   |  😊  | 😐  |   ❓   | ❓  | ❓  |
 | Felipe Hara    |   ❌   | ❌  |   ❌   |  ❌  | ❌  |   ❌   | ❌  | ❌  |
 | Joan Guilherme |   😃   | 😟  |   😐   |  😐  | 😟  |   ❓   | ❓  | ❓  |
